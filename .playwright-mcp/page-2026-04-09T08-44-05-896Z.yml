@@ -1,0 +1,342 @@
+- generic [active] [ref=e1]:
+  - link "Skip to content" [ref=e2] [cursor=pointer]:
+    - /url: "#content"
+  - banner [ref=e3]:
+    - generic [ref=e4]:
+      - paragraph [ref=e7]: "Clubs :"
+      - navigation "Menu" [ref=e10]:
+        - list [ref=e11]:
+          - listitem [ref=e12]:
+            - link "EFC Home" [ref=e13] [cursor=pointer]:
+              - /url: https://elitefightclub.com/
+          - listitem [ref=e14]:
+            - link "Bangkok" [ref=e15] [cursor=pointer]:
+              - /url: https://elitefightclub.com/bangkok/
+          - listitem [ref=e16]:
+            - link "Huahin" [ref=e17] [cursor=pointer]:
+              - /url: https://elitefightclub.com/hua-hin/
+          - listitem [ref=e18]:
+            - link "Koh Mak" [ref=e19] [cursor=pointer]:
+              - /url: https://elitefightclub.com/koh-mak/
+          - listitem [ref=e20]:
+            - link "Phuket" [ref=e21] [cursor=pointer]:
+              - /url: https://elitefightclub.com/phuket/
+    - generic [ref=e22]:
+      - link "Huahin" [ref=e23] [cursor=pointer]:
+        - /url: https://elitefightclub.com/hua-hin/
+        - paragraph [ref=e28]: Huahin
+      - generic [ref=e29]:
+        - navigation "Menu" [ref=e32]:
+          - list [ref=e33]:
+            - listitem [ref=e34]:
+              - link "Home" [ref=e35] [cursor=pointer]:
+                - /url: "#home"
+            - listitem [ref=e36]:
+              - link "Facilities" [ref=e37] [cursor=pointer]:
+                - /url: "#facilities"
+            - listitem [ref=e38]:
+              - link "Team" [ref=e39] [cursor=pointer]:
+                - /url: "#team"
+            - listitem [ref=e40]:
+              - link "Classes" [ref=e41] [cursor=pointer]:
+                - /url: "#classes"
+            - listitem [ref=e42]:
+              - link "Contact" [ref=e43] [cursor=pointer]:
+                - /url: "#contact"
+        - link "Book now" [ref=e47] [cursor=pointer]:
+          - /url: "#booknow"
+          - generic [ref=e49]: Book now
+  - generic [ref=e50]:
+    - generic [ref=e52]:
+      - heading "Elite Fight Club Huahin" [level=1] [ref=e55]:
+        - text: Elite Fight Club
+        - text: Huahin
+      - generic [ref=e56]:
+        - link "Book Now" [ref=e60] [cursor=pointer]:
+          - /url: "#booknow"
+          - generic [ref=e62]: Book Now
+        - link "Classes" [ref=e66] [cursor=pointer]:
+          - /url: "#classes"
+          - generic [ref=e68]: Classes
+    - generic [ref=e70]:
+      - generic [ref=e74]:
+        - link [ref=e75] [cursor=pointer]:
+          - /url: https://elitefightclub.com/wp-content/uploads/2025/04/P1213610.jpg
+          - img [ref=e76]
+        - link [ref=e78] [cursor=pointer]:
+          - /url: https://elitefightclub.com/wp-content/uploads/2025/04/P1213628.jpg
+          - img [ref=e79]
+        - link [ref=e81] [cursor=pointer]:
+          - /url: https://elitefightclub.com/wp-content/uploads/2025/04/P1213583.jpg
+          - img [ref=e82]
+        - link [ref=e84] [cursor=pointer]:
+          - /url: https://elitefightclub.com/wp-content/uploads/2025/04/P1213642.jpg
+          - img [ref=e85]
+        - link [ref=e87] [cursor=pointer]:
+          - /url: https://elitefightclub.com/wp-content/uploads/2025/04/P1213646.jpg
+          - img [ref=e88]
+        - link [ref=e90] [cursor=pointer]:
+          - /url: https://elitefightclub.com/wp-content/uploads/2025/04/P1213694.jpg
+          - img [ref=e91]
+        - link [ref=e93] [cursor=pointer]:
+          - /url: https://elitefightclub.com/wp-content/uploads/2025/04/P1213676.jpg
+          - img [ref=e94]
+        - link [ref=e96] [cursor=pointer]:
+          - /url: https://elitefightclub.com/wp-content/uploads/2025/04/P1213684.jpg
+          - img [ref=e97]
+        - link [ref=e99] [cursor=pointer]:
+          - /url: https://elitefightclub.com/wp-content/uploads/2025/04/P1213688.jpg
+          - img [ref=e100]
+        - link [ref=e102] [cursor=pointer]:
+          - /url: https://elitefightclub.com/wp-content/uploads/2025/04/P1213699.jpg
+          - img [ref=e103]
+        - link [ref=e105] [cursor=pointer]:
+          - /url: https://elitefightclub.com/wp-content/uploads/2025/04/P1214064.jpg
+          - img [ref=e106]
+        - link [ref=e108] [cursor=pointer]:
+          - /url: https://elitefightclub.com/wp-content/uploads/2025/04/P1224578.jpg
+          - img [ref=e109]
+        - link [ref=e111] [cursor=pointer]:
+          - /url: https://elitefightclub.com/wp-content/uploads/2025/04/P1224615.jpg
+          - img [ref=e112]
+        - link [ref=e114] [cursor=pointer]:
+          - /url: https://elitefightclub.com/wp-content/uploads/2025/04/P1224636.jpg
+          - img [ref=e115]
+        - link [ref=e117] [cursor=pointer]:
+          - /url: https://elitefightclub.com/wp-content/uploads/2025/04/P1224675.jpg
+          - img [ref=e118]
+        - link [ref=e120] [cursor=pointer]:
+          - /url: https://elitefightclub.com/wp-content/uploads/2025/04/433685628_925816159552424_422401957450071469_n.jpg
+          - img [ref=e121]
+        - link [ref=e123] [cursor=pointer]:
+          - /url: https://elitefightclub.com/wp-content/uploads/2025/04/P1213600.jpg
+          - img [ref=e124]
+        - link [ref=e126] [cursor=pointer]:
+          - /url: https://elitefightclub.com/wp-content/uploads/2025/04/P1213622.jpg
+          - img [ref=e127]
+        - link [ref=e129] [cursor=pointer]:
+          - /url: https://elitefightclub.com/wp-content/uploads/2025/04/P1213637.jpg
+          - img [ref=e130]
+        - link [ref=e132] [cursor=pointer]:
+          - /url: https://elitefightclub.com/wp-content/uploads/2025/04/P1213632.jpg
+          - img [ref=e133]
+        - link [ref=e135] [cursor=pointer]:
+          - /url: https://elitefightclub.com/wp-content/uploads/2025/04/P1224607.jpg
+          - img [ref=e136]
+        - link [ref=e138] [cursor=pointer]:
+          - /url: https://elitefightclub.com/wp-content/uploads/2025/04/434135255_925815896219117_7066829178452282737_n.jpg
+          - img [ref=e139]
+        - link [ref=e141] [cursor=pointer]:
+          - /url: https://elitefightclub.com/wp-content/uploads/2025/04/442424040_979916397475733_333271634220476025_n.jpg
+          - img [ref=e142]
+        - link [ref=e144] [cursor=pointer]:
+          - /url: https://elitefightclub.com/wp-content/uploads/2025/04/447297733_979915640809142_2074204675682762479_n.jpg
+          - img [ref=e145]
+        - link [ref=e147] [cursor=pointer]:
+          - /url: https://elitefightclub.com/wp-content/uploads/2025/04/P1213594.jpg
+          - img [ref=e148]
+        - link [ref=e150] [cursor=pointer]:
+          - /url: https://elitefightclub.com/wp-content/uploads/2025/04/413052438_860668859400488_4133285246432104545_n.jpg
+          - img [ref=e151]
+      - generic [ref=e154]:
+        - heading "Facilities" [level=2] [ref=e157]
+        - generic [ref=e159]:
+          - paragraph [ref=e160]: “Performance training center”
+          - paragraph [ref=e161]: Based on athletes development led by world class professional fighters & coaches located on a pristine property covering over 7000 square meters of nature resort.
+          - paragraph [ref=e162]: We offer accommodations with a swimming pool, fully equipped boxing gym, functional training & conditioning area, recovery zone with sauna, steam room and ice bath with a restaurant to fulfill your journey.
+          - paragraph [ref=e163]: Surrounded by nature, close to the Sea and & elephant reserve, Elite Fight Club, Hua Hin will transform you.
+          - paragraph [ref=e164]: "Accommodations:"
+        - list [ref=e168]:
+          - listitem [level=1] [ref=e169]: 8 Private Bungalows (king size beds)
+          - listitem [level=1] [ref=e170]: Air conditioning
+          - listitem [level=1] [ref=e171]: Smart TV
+          - listitem [level=1] [ref=e172]: Fridge
+          - listitem [level=1] [ref=e173]: Swimming Pool
+    - generic [ref=e174]:
+      - generic [ref=e176]:
+        - heading "Our Team" [level=2] [ref=e179]
+        - paragraph [ref=e182]: Our experienced coaches are fully dedicated to helping each individual improve both physically and mentally, no matter their goals. From world-class athletes to complete beginners, every session is personalized to bring out the best in you.
+      - generic [ref=e186]:
+        - link [ref=e187] [cursor=pointer]:
+          - /url: https://elitefightclub.com/wp-content/uploads/2025/04/4hoWUnMi.jpeg
+          - img [ref=e188]
+        - link [ref=e190] [cursor=pointer]:
+          - /url: https://elitefightclub.com/wp-content/uploads/2025/04/Wmather-109.jpg
+          - img [ref=e191]
+        - link [ref=e193] [cursor=pointer]:
+          - /url: https://elitefightclub.com/wp-content/uploads/2025/04/P1224456.jpg
+          - img [ref=e194]
+        - link [ref=e196] [cursor=pointer]:
+          - /url: https://elitefightclub.com/wp-content/uploads/2025/04/P1224448.jpg
+          - img [ref=e197]
+        - link [ref=e199] [cursor=pointer]:
+          - /url: https://elitefightclub.com/wp-content/uploads/2025/04/F596F088-C9ED-4D92-A2D3-426D8FFFC5CC.jpg
+          - img [ref=e200]
+        - link [ref=e202] [cursor=pointer]:
+          - /url: https://elitefightclub.com/wp-content/uploads/2025/04/DSC01737.jpg
+          - img [ref=e203]
+        - link [ref=e205] [cursor=pointer]:
+          - /url: https://elitefightclub.com/wp-content/uploads/2025/04/DSC01732.jpg
+          - img [ref=e206]
+        - link [ref=e208] [cursor=pointer]:
+          - /url: https://elitefightclub.com/wp-content/uploads/2025/04/DSC01696.jpg
+          - img [ref=e209]
+        - link [ref=e211] [cursor=pointer]:
+          - /url: https://elitefightclub.com/wp-content/uploads/2025/04/DSC01675.jpg
+          - img [ref=e212]
+        - link [ref=e214] [cursor=pointer]:
+          - /url: https://elitefightclub.com/wp-content/uploads/2025/04/DSC01657.jpg
+          - img [ref=e215]
+        - link [ref=e217] [cursor=pointer]:
+          - /url: https://elitefightclub.com/wp-content/uploads/2025/04/DSC01655.jpg
+          - img [ref=e218]
+        - link [ref=e220] [cursor=pointer]:
+          - /url: https://elitefightclub.com/wp-content/uploads/2025/04/DSC01642.jpg
+          - img [ref=e221]
+        - link [ref=e223] [cursor=pointer]:
+          - /url: https://elitefightclub.com/wp-content/uploads/2025/04/DSC01636.jpg
+          - img [ref=e224]
+        - link [ref=e226] [cursor=pointer]:
+          - /url: https://elitefightclub.com/wp-content/uploads/2025/04/DSC01551.jpg
+          - img [ref=e227]
+        - link [ref=e229] [cursor=pointer]:
+          - /url: https://elitefightclub.com/wp-content/uploads/2025/04/DSC00579.jpg
+          - img [ref=e230]
+        - link [ref=e232] [cursor=pointer]:
+          - /url: https://elitefightclub.com/wp-content/uploads/2025/04/A1DBAC74-5D71-404B-80FE-3B336F7D9234.jpg
+          - img [ref=e233]
+        - link [ref=e235] [cursor=pointer]:
+          - /url: https://elitefightclub.com/wp-content/uploads/2025/04/453235686_1023104593156913_1151932834427631596_n.jpg
+          - img [ref=e236]
+        - link [ref=e238] [cursor=pointer]:
+          - /url: https://elitefightclub.com/wp-content/uploads/2025/04/19-DSC00424.jpg
+          - img [ref=e239]
+        - link [ref=e241] [cursor=pointer]:
+          - /url: https://elitefightclub.com/wp-content/uploads/2025/04/15ED3ED2-9177-4E15-BC5B-3C47B8DAAA08.jpg
+          - img [ref=e242]
+    - generic [ref=e245]:
+      - heading "Classes" [level=2] [ref=e248]
+      - generic "Tabs. Open items with Enter or Space, close with Escape and navigate using the Arrow keys." [ref=e255]:
+        - tablist [ref=e256]:
+          - tab "Muay Thai" [selected] [ref=e257] [cursor=pointer]:
+            - generic [ref=e258]: Muay Thai
+          - tab "Hyrox" [ref=e259] [cursor=pointer]:
+            - generic [ref=e260]: Hyrox
+          - tab "CrossFit" [ref=e261] [cursor=pointer]:
+            - generic [ref=e262]: CrossFit
+          - tab "S&C" [ref=e263] [cursor=pointer]:
+            - generic [ref=e264]: S&C
+        - tabpanel "Muay Thai" [ref=e266]:
+          - generic [ref=e270]:
+            - heading "Muay Thai" [level=3] [ref=e273]
+            - paragraph [ref=e276]: Develop power, speed, and precision with our striking-focused classes. Whether you’re a beginner or an experienced fighter, our sessions will help refine your technique, boost your fitness, and sharpen your mental toughness.
+    - generic [ref=e281]:
+      - heading "Contact" [level=2] [ref=e284]
+      - list [ref=e287]:
+        - listitem [ref=e288]:
+          - generic [ref=e289]: victor@elitefightclub.com
+        - listitem [ref=e290]:
+          - generic [ref=e291]: +(66) 97-292-1696
+      - list [ref=e294]:
+        - listitem [ref=e295]:
+          - link "Instagram" [ref=e296] [cursor=pointer]:
+            - /url: https://www.instagram.com/elitefightclubhuahin/
+            - generic [ref=e297]: Instagram
+            - img [ref=e298]
+        - listitem [ref=e300]:
+          - link "Facebook" [ref=e301] [cursor=pointer]:
+            - /url: https://www.facebook.com/elitefightclubhuahin/
+            - generic [ref=e302]: Facebook
+            - img [ref=e303]
+    - generic [ref=e306]:
+      - heading "Book now" [level=2] [ref=e309]
+      - heading "Muaythai Camp (Huahin)" [level=2] [ref=e312]
+      - generic [ref=e314]:
+        - paragraph [ref=e315]: "Join the ranks of Thai fighters as you will be learning the culture and techniques of traditional Thai style MuayThai boxing. You will be training with, and under Muay Thai champions who will push the limits of your abilities to improve your techniques. ALL PACKAGES INCLUDE:"
+        - list [ref=e316]:
+          - listitem [ref=e317]: MuayThai training access
+          - listitem [ref=e318]: Boxing training access
+          - listitem [ref=e319]: Gym access
+          - listitem [ref=e320]: Swimming pool access
+          - listitem [ref=e321]: Individual bungalow with air-con, smart TV, and fridge
+          - listitem [ref=e322]: Recovery Zone access (Ice bath, Sauna, Steam room)
+      - link "Book Muaythai Camp" [ref=e326] [cursor=pointer]:
+        - /url: https://elitefightclub.com/hua-hin/muaythai-camp/
+        - generic [ref=e328]: Book Muaythai Camp
+      - heading "Book Classes" [level=2] [ref=e335]
+      - paragraph [ref=e338]: "ALL PACKAGES INCLUDE: – MuayThai training access – Boxing training access – Gym access"
+      - link "Book Gym Access or classes" [ref=e342] [cursor=pointer]:
+        - /url: https://wba.exsportia.com/16503577
+        - generic [ref=e344]: Book Gym Access or classes
+  - contentinfo [ref=e345]:
+    - generic [ref=e346]:
+      - generic [ref=e347]:
+        - link [ref=e350] [cursor=pointer]:
+          - /url: https://elitefightclub.com
+        - navigation "Menu" [ref=e353]:
+          - list [ref=e354]:
+            - listitem [ref=e355]:
+              - link "Legal notices" [ref=e356] [cursor=pointer]:
+                - /url: https://elitefightclub.com/legal-notices/
+            - listitem [ref=e357]:
+              - link "Privacy Policy" [ref=e358] [cursor=pointer]:
+                - /url: https://elitefightclub.com/privacy-policy/
+        - generic [ref=e363]:
+          - paragraph [ref=e366]: created by
+          - link [ref=e369] [cursor=pointer]:
+            - /url: https://okparfait.fr
+      - generic [ref=e370]:
+        - paragraph [ref=e373]: Classes
+        - navigation "Menu" [ref=e380]:
+          - list [ref=e381]:
+            - listitem [ref=e382]:
+              - link "Muay Thai" [ref=e383] [cursor=pointer]:
+                - /url: https://elitefightclub.com/classes/muay-thai/
+            - listitem [ref=e384]:
+              - link "Brazilian Jiu-Jitsu (BJJ)" [ref=e385] [cursor=pointer]:
+                - /url: https://elitefightclub.com/classes/brazilian-jiu-jitsu/
+            - listitem [ref=e386]:
+              - link "Hyrox" [ref=e387] [cursor=pointer]:
+                - /url: https://elitefightclub.com/classes/hyrox/
+            - listitem [ref=e388]:
+              - link "Strength & Conditioning (S&C)" [ref=e389] [cursor=pointer]:
+                - /url: https://elitefightclub.com/classes/strength-conditioning/
+            - listitem [ref=e390]:
+              - link "Crossfit" [ref=e391] [cursor=pointer]:
+                - /url: https://elitefightclub.com/classes/crossfit/
+            - listitem [ref=e392]:
+              - link "Boxing" [ref=e393] [cursor=pointer]:
+                - /url: https://elitefightclub.com/classes/boxing/
+      - generic [ref=e394]:
+        - paragraph [ref=e397]: Our clubs
+        - navigation "Menu" [ref=e404]:
+          - list [ref=e405]:
+            - listitem [ref=e406]:
+              - link "Bangkok" [ref=e407] [cursor=pointer]:
+                - /url: https://elitefightclub.com/bangkok/
+            - listitem [ref=e408]:
+              - link "Huahin" [ref=e409] [cursor=pointer]:
+                - /url: https://elitefightclub.com/hua-hin/
+            - listitem [ref=e410]:
+              - link "Koh Mak" [ref=e411] [cursor=pointer]:
+                - /url: https://elitefightclub.com/koh-mak/
+            - listitem [ref=e412]:
+              - link "Phuket" [ref=e413] [cursor=pointer]:
+                - /url: https://elitefightclub.com/phuket/
+      - generic [ref=e414]:
+        - paragraph [ref=e417]: About
+        - navigation "Menu" [ref=e424]:
+          - list [ref=e425]:
+            - listitem [ref=e426]:
+              - link "About" [ref=e427] [cursor=pointer]:
+                - /url: https://elitefightclub.com/about/
+            - listitem [ref=e428]:
+              - link "Contact" [ref=e429] [cursor=pointer]:
+                - /url: https://elitefightclub.com/contact/
+        - link "Contact us" [ref=e433] [cursor=pointer]:
+          - /url: https://elitefightclub.com/contact/
+          - generic [ref=e435]: Contact us
+  - generic [ref=e441] [cursor=pointer]:
+    - img "en" [ref=e442]
+    - text: en
+  - generic [ref=e444]: desktop
